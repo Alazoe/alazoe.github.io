@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Solo páginas públicas (las que enlaza la portada). Las herramientas internas llevan noindex y no van aquí. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://avivet.cl/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://avivet.cl/</loc><lastmod>2026-12-22</lastmod></url>
 
   <!-- Guías técnicas -->
   <url><loc>https://avivet.cl/avivet/Recursos/bioseguridad/</loc><lastmod>2026-08-16</lastmod></url>
